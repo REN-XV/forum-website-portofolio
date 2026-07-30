@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Forum: Ruang Diskusi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background atmospheric orbs -->
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+    <div class="background-orb orb-3"></div>
+
+    <div class="app-wrapper">
+        <header class="glass-nav">
+            <div class="logo">
+                <i class="fas fa-satellite-dish"></i>
+                <h1>Nexus Diskusi</h1>
+            </div>
+            <div class="user-profile" id="userProfilePanel">
+                <!-- User name & avatar injected here -->
+            </div>
+        </header>
+
+        <main class="main-container">
+            <!-- Modal/Dialog for Name Setup -->
+            <div id="authModal" class="modal hidden">
+                <div class="modal-content">
+                    <h2>Selamat Datang!</h2>
+                    <p>Siapa nama Anda? Teman Anda akan melihat nama ini saat Anda membuat postingan.</p>
+                    <input type="text" id="usernameInput" placeholder="Masukkan nama panggilan...">
+                    <button class="btn primary" id="saveNameBtn">Mulai Diskusi</button>
+                </div>
+            </div>
+
+            <!-- New Thread Section -->
+            <section class="create-post-section glass-panel">
+                <h3>Buat Topik Diskusi Baru</h3>
+                <div class="input-group">
+                    <input type="text" id="threadTitle" placeholder="Judul Topik Diskusi...">
+                </div>
+                <div class="input-group">
+                    <textarea id="threadContent" rows="3" placeholder="Apa yang ingin Anda sampaikan ke teman Anda?"></textarea>
+                </div>
+                <div class="action-row">
+                    <button class="btn primary" id="postThreadBtn">
+                        <i class="fas fa-paper-plane"></i> Posting Topik
+                    </button>
+                </div>
+            </section>
+
+            <!-- Threads Feed -->
+            <section class="threads-feed" id="threadsFeed">
+                <div class="loader"><i class="fas fa-spinner fa-spin"></i> Memuat diskusi server...</div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
